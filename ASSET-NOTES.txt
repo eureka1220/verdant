@@ -1,0 +1,6 @@
+ASSET NOTES
+
+- assets/hero-outdoor-living.webp: original AI-generated visual created for this demonstration.
+- assets/hero-source.png: original high-resolution source for the generated hero. Keep as an editable source; use the WebP in the live page.
+- Other service/project photographs currently reference images.unsplash.com URLs. They are externally hosted demo references. For a production site, select the contractor's own approved photography or download properly licensed images, optimize them to WebP/AVIF, and host them locally.
+- No image in this package should be interpreted as proof of an actual client project.
